@@ -1,10 +1,10 @@
 # Advanced Configuration
 
-This page documents advanced RestrictorTray settings that are not available in the GUI.
+This page documents advanced RestrictorTray settings that are not available through the GUI.
 
-Most users will never need to change these settings.
+Most users will never need to modify these settings.
 
-Only modify these values if you understand their purpose.
+Only change these values if you understand their purpose.
 
 ---
 
@@ -17,7 +17,7 @@ Always:
 3. Save changes  
 4. Restart RestrictorTray  
 
-Incorrect values may prevent RestrictorTray from working.
+Incorrect settings may prevent RestrictorTray from working properly.
 
 ---
 
@@ -347,6 +347,156 @@ Using a custom build.
 Safe to Change:
 
 No
+
+---
+
+# System Default Modes
+
+Each supported system defines a default restrictor mode.
+
+This mode is used when:
+
+- A game launches  
+- No override exists for that game  
+
+Overrides always take priority over default modes.
+
+⚠️ Most users should NOT change DefaultMode settings.
+
+Changing DefaultMode to 4-way may cause incorrect behavior in many games.
+
+Use overrides instead when possible.
+
+---
+
+## MAME DefaultMode
+
+Section:
+
+[MAME]
+
+Default:
+
+8
+
+Description:
+
+Sets the default restrictor mode for:
+
+All MAME games.
+
+Exceptions:
+
+Games listed in:
+
+[MAME_FourWay]  
+[MAME_Overrides]
+
+Recommended:
+
+8
+
+Safe to Change:
+
+Yes
+
+Example:
+
+DefaultMode=8
+
+---
+
+## RetroArch DefaultMode
+
+Section:
+
+[RetroArch]
+
+Default:
+
+8
+
+Description:
+
+Sets the default restrictor mode for:
+
+All RetroArch games.
+
+Most console games:
+
+Use 8-way controls.
+
+Overrides are typically used only for:
+
+Pac-Man style games.
+
+Recommended:
+
+8
+
+Safe to Change:
+
+Yes
+
+---
+
+## PCGames DefaultMode
+
+Section:
+
+[PCGames]
+
+Default:
+
+8
+
+Description:
+
+Sets the default restrictor mode for:
+
+PC-based games.
+
+Most PC games:
+
+Use 8-way controls.
+
+Recommended:
+
+8
+
+Safe to Change:
+
+Yes
+
+---
+
+## TeknoParrot DefaultMode
+
+Section:
+
+[TeknoParrot]
+
+Default:
+
+8
+
+Description:
+
+Sets the default restrictor mode for:
+
+TeknoParrot games.
+
+Overrides should be used for:
+
+Specific 4-way titles.
+
+Recommended:
+
+8
+
+Safe to Change:
+
+Yes
 
 ---
 
