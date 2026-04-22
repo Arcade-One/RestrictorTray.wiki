@@ -12,8 +12,7 @@ Before installing RestrictorTray, make sure you have:
 
 - Windows 10 or later
 - GRS TOS Switchable 4-to-8-Way Restrictor
-- Available USB port
-- Administrator access to Windows
+- TOS428 Command Line Utility
 
 ---
 
@@ -62,6 +61,14 @@ This helps prevent conflicts with other USB devices.
 
 3. Click:
 
+**Check Assigned COM Port**
+
+This will display the COM port currently assigned by Windows.
+
+Make note of this COM number — you will use it to identify the correct device in Device Manager.
+
+4. Click:
+
 **Change Assigned COM Port**
 
 This will open Device Manager.
@@ -74,11 +81,11 @@ This will open Device Manager.
 
 **Ports (COM & LPT)**
 
-2. Locate:
+2. Locate the device matching the COM port shown earlier  
+   (Example: USB Serial Device (COM5))
 
-USB Serial Device (COMx)
+3. Right-click the correct device → Properties  
 
-3. Right-click → Properties  
 4. Go to:
 
 **Port Settings → Advanced**
@@ -88,6 +95,7 @@ USB Serial Device (COMx)
 COM Port Number → COM48
 
 6. Click OK  
+
 7. Close Device Manager
 
 ---
@@ -137,7 +145,7 @@ If it does:
 
 ---
 
-# Step 6 — Set COM Port in RestrictorTray
+# Step 6 — Confirm COM Port in RestrictorTray
 
 Confirm:
 
@@ -180,25 +188,6 @@ Run as administrator
 Or:
 
 Set permanent administrator mode in Properties.
-
----
-
-# Recommended Folder Layout
-
-Example setup:
-
-D:\Arcade\
-├── Utilities\
-│   └── RestrictorTray\
-│       ├── RestrictorTray.exe  
-│       ├── RestrictorTray.ini  
-│  
-├── Emulators\
-│   └── MAME\
-│  
-├── Games\
-
-Keeping utilities separate helps organization.
 
 ---
 
