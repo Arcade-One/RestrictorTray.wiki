@@ -199,15 +199,3 @@ Or:
 Set permanent administrator mode in Properties.
 
 ---
-
-# Next Step
-
-Continue to:
-
-➡ **[[Quick Start]]**
-
-This will guide you through:
-
-- Configuring MAME  
-- Rebuilding the XML database  
-- Running your first automatic switch
