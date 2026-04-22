@@ -18,7 +18,7 @@ Before installing RestrictorTray, make sure you have:
 
 # Step 1 — Install the TOS428 Command Line Utility
 
-RestrictorTray communicates with the restrictor using the official GRS command-line utility.
+RestrictorTray communicates with the restrictor using the official GRS / tsticks command-line utility.
 
 Download it here:
 
