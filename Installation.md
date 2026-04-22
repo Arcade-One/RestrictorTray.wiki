@@ -78,8 +78,6 @@ Go to:
 
 **COM Configuration**
 
-(See: [[COM Configuration]])
-
 Click:
 
 **Check Assigned COM Port**
