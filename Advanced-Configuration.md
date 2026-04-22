@@ -638,21 +638,3 @@ If troubleshooting:
 ➡ See **[[Troubleshooting]]**
 
 ---
-
-# Next Steps
-
-Return to:
-
-➡ **[[GUI Reference]]**
-
-Or:
-
-➡ **[[Troubleshooting]]**
-
-You may also continue to:
-
-- [[Overrides Guide]]  
-- [[MAME Setup]]  
-- [[RetroArch Setup]]  
-- [[PC Games Setup]]  
-- [[TeknoParrot Setup]]
