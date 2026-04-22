@@ -10,9 +10,9 @@ Follow each step carefully to ensure proper restrictor operation.
 
 Before installing RestrictorTray, make sure you have:
 
-- Windows 10 or later
-- GRS TOS Switchable 4-to-8-Way Restrictor
-- TOS428 Command Line Utility
+- Windows 10 or later  
+- GRS TOS Switchable 4-to-8-Way Restrictor  
+- TOS428 Command Line Utility  
 
 ---
 
@@ -78,6 +78,8 @@ Go to:
 
 **COM Configuration**
 
+(See: [[COM Configuration]])
+
 Click:
 
 **Check Assigned COM Port**
@@ -141,6 +143,8 @@ Inside:
 
 **COM Configuration**
 
+(See: [[COM Configuration]])
+
 If COM48 is not selected:
 
 Enter:
@@ -169,6 +173,10 @@ The restrictor should physically switch positions.
 If it does:
 
 ✅ Installation successful
+
+If it does not:
+
+➡ See: [[Troubleshooting]]
 
 ---
 
@@ -200,10 +208,18 @@ Set permanent administrator mode in Properties.
 
 Continue to:
 
-➡ **Quick Start**
+➡ **[[Quick Start]]**
 
 This will guide you through:
 
 - Configuring MAME  
 - Rebuilding the XML database  
-- Running your first automatic switch
+- Running your first automatic switch  
+
+After Quick Start, you may continue to:
+
+- [[GUI Reference]]  
+- [[MAME Setup]]  
+- [[RetroArch Setup]]  
+- [[PC Games Setup]]  
+- [[TeknoParrot Setup]]
