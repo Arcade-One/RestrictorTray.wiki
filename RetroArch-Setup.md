@@ -50,7 +50,7 @@ These are typically arcade-style titles.
 
 RetroArch uses:
 
-DefaultMode = 8
+DefaultMode = 8-way
 
 Recommended value:
 
@@ -147,18 +147,31 @@ This ensures reliable detection.
 
 # Recommended RetroArch Workflow
 
-Typical setup:
+Most RetroArch games should use:
 
-1. Install RetroArch normally
-2. Configure cores
-3. Add overrides only when needed
-4. Leave default mode set to 8-way
+8-way mode
+
+This is the default behavior.
+
+Only add RestrictorTray overrides for games that benefit from:
+
+4-way movement
+
+Typical examples:
+
+- Pac-Man ports  
+- Ms. Pac-Man ports  
+- Donkey Kong ports  
+- Frogger ports  
 
 Most users only need:
 
-A few overrides
+A small number of overrides.
 
-Not many.
+Important:
+
+RestrictorTray overrides are separate from RetroArch overrides.  
+RetroArch core overrides and game overrides do not affect restrictor behavior.
 
 ---
 
