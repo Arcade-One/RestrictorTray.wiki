@@ -288,23 +288,3 @@ For performance tuning:
 ➡ See **[[GUI Reference]]**
 
 ---
-
-# Next Steps
-
-Continue to:
-
-➡ **[[PC Games Setup]]**
-
-To configure Windows-based games.
-
-Or:
-
-➡ **[[TeknoParrot Setup]]**
-
-To configure arcade-based PC systems.
-
-You may also continue to:
-
-- [[Overrides Guide]]  
-- [[GUI Reference]]  
-- [[Advanced Configuration]]
