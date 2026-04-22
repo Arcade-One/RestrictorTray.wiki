@@ -21,22 +21,36 @@ RestrictorTray communicates directly with the TOS428 command-line utility to con
 RestrictorTray currently supports:
 
 ### MAME
-- Automatic detection of 4-way games using the MAME XML database
-- Per-game override support
-- Automatic fallback to system default when no override exists
+- Automatic detection of 4-way games using the MAME XML database  
+- Per-game override support  
+- Automatic fallback to system default when no override exists  
+
+➡ See: [[MAME Setup]]
+
+---
 
 ### RetroArch
-- Default 8-way operation
-- Optional per-game 4-way overrides
-- ROM-based detection
+- Default 8-way operation  
+- Optional per-game 4-way overrides  
+- ROM-based detection  
+
+➡ See: [[RetroArch Setup]]
+
+---
 
 ### PC Games
-- Supports standard Windows `.exe` games
-- Useful for arcade-style PC titles requiring 4-way restrictors
+- Supports standard Windows `.exe` games  
+- Useful for arcade-style PC titles requiring 4-way restrictors  
+
+➡ See: [[PC Games Setup]]
+
+---
 
 ### TeknoParrot
-- Detects games using TeknoParrot profile XML files
-- Supports per-game overrides
+- Detects games using TeknoParrot profile XML files  
+- Supports per-game overrides  
+
+➡ See: [[TeknoParrot Setup]]
 
 ---
 
@@ -46,10 +60,10 @@ RestrictorTray monitors running processes in real time.
 
 When a supported game launches:
 
-1. The game is detected
-2. The game type is identified
-3. The correct restrictor mode is determined
-4. The restrictor is switched automatically
+1. The game is detected  
+2. The game type is identified  
+3. The correct restrictor mode is determined  
+4. The restrictor is switched automatically  
 
 When the game exits:
 
@@ -61,18 +75,18 @@ All switching is handled automatically with no user interaction required.
 
 # Key Features
 
-- Automatic 4-way / 8-way restrictor switching
-- Multi-system support
-- MAME XML-based 4-way detection
-- RetroArch content detection
-- PC game executable detection
-- TeknoParrot profile detection
-- Per-game override system
-- Built-in configuration GUI
-- COM port management tools
-- Restrictor testing controls
-- Runs in system tray
-- Lightweight background operation
+- Automatic 4-way / 8-way restrictor switching  
+- Multi-system support  
+- MAME XML-based 4-way detection  
+- RetroArch content detection  
+- PC game executable detection  
+- TeknoParrot profile detection  
+- Per-game override system  
+- Built-in configuration GUI  
+- COM port management tools  
+- Restrictor testing controls  
+- Runs in system tray  
+- Lightweight background operation  
 
 ---
 
@@ -82,14 +96,14 @@ If this is your first time using RestrictorTray:
 
 ➡ Continue to:
 
-**Installation Guide**
+**[[Installation]]**
 
 This will walk you through:
 
-- Selecting the TOS428 install folder
-- Configuring COM ports
-- Setting up MAME
-- Running your first test
+- Selecting the TOS428 install folder  
+- Configuring COM ports  
+- Setting up MAME  
+- Running your first test  
 
 ---
 
@@ -97,13 +111,15 @@ This will walk you through:
 
 Typical usage looks like this:
 
-1. Launch RestrictorTray
-2. Configure system paths
-3. Run MAME XML rebuild
-4. Launch games normally
-5. Restrictor switches automatically
+1. Launch RestrictorTray  
+2. Configure system paths  
+3. Run MAME XML rebuild  
+4. Launch games normally  
+5. Restrictor switches automatically  
 
 No additional setup is required once configured.
+
+➡ See also: [[Quick Start]]
 
 ---
 
@@ -111,15 +127,19 @@ No additional setup is required once configured.
 
 RestrictorTray provides:
 
-- Graphical configuration interface
-- Per-system settings
-- Per-game overrides
-- COM port tools
-- MAME database rebuilding
+- Graphical configuration interface  
+- Per-system settings  
+- Per-game overrides  
+- COM port tools  
+- MAME database rebuilding  
 
 All configuration is stored in:
 
 **RestrictorTray.ini**
+
+Advanced users may also review:
+
+➡ [[Advanced Configuration]]
 
 ---
 
@@ -127,15 +147,17 @@ All configuration is stored in:
 
 Use the links below to continue setup:
 
-- Installation
-- Quick Start
-- MAME Setup
-- RetroArch Setup
-- PC Games Setup
-- TeknoParrot Setup
-- Overrides Guide
-- COM Configuration
-- Troubleshooting
+- [[Installation]]  
+- [[Quick Start]]  
+- [[GUI Reference]]  
+- [[MAME Setup]]  
+- [[RetroArch Setup]]  
+- [[PC Games Setup]]  
+- [[TeknoParrot Setup]]  
+- [[Overrides Guide]]  
+- [[COM Configuration]]  
+- [[Advanced Configuration]]  
+- [[Troubleshooting]]  
 
 ---
 
@@ -143,19 +165,19 @@ Use the links below to continue setup:
 
 RestrictorTray is designed for:
 
-- Arcade cabinets
-- Multi-system arcade setups
-- Frontend-based launch environments
-- Users running mixed 4-way and 8-way games
+- Arcade cabinets  
+- Multi-system arcade setups  
+- Frontend-based launch environments  
+- Users running mixed 4-way and 8-way games  
 
 Typical frontends include:
 
-- RocketLauncher
-- HyperSpin
-- LaunchBox
-- BigBox
-- AttractMode
-- Other launcher systems
+- RocketLauncher  
+- HyperSpin  
+- LaunchBox  
+- BigBox  
+- AttractMode  
+- Other launcher systems  
 
 ---
 
@@ -173,6 +195,6 @@ If something isn't working:
 
 ➡ Go to:
 
-**Troubleshooting**
+**[[Troubleshooting]]**
 
 Most setup issues can be resolved quickly using that guide.
