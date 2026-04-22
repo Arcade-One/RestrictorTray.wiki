@@ -532,23 +532,3 @@ If problems continue:
 ➡ See **[[Advanced Configuration]]**
 
 ---
-
-# Next Steps
-
-Return to:
-
-➡ **[[Quick Start]]**
-
-To verify configuration.
-
-Or:
-
-➡ **[[GUI Reference]]**
-
-For detailed explanations of all settings.
-
-You may also continue to:
-
-- [[MAME Setup]]  
-- [[Overrides Guide]]  
-- [[COM Configuration]]
