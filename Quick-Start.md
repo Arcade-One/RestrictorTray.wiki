@@ -2,7 +2,9 @@
 
 This guide walks you through configuring RestrictorTray for the first time and verifying that automatic restrictor switching is working.
 
-This assumes you have already completed the **Installation** guide.
+This assumes you have already completed the:
+
+➡ **[[Installation]]**
 
 ---
 
@@ -15,6 +17,8 @@ RestrictorTray.exe
 The main configuration window will appear.
 
 If prompted to select the TOS428 installation folder, complete that step before continuing.
+
+(See: [[Installation]])
 
 ---
 
@@ -36,6 +40,10 @@ After selecting the executable:
 
 The path will be saved automatically.
 
+For additional configuration options, see:
+
+➡ **[[MAME Setup]]**
+
 ---
 
 # Step 3 — Build the MAME Game Database
@@ -53,6 +61,10 @@ This step may take **30–90 seconds** depending on your system.
 When complete:
 
 The XML database will be saved automatically.
+
+For troubleshooting XML build issues:
+
+➡ See **[[Troubleshooting]]**
 
 ---
 
@@ -76,6 +88,10 @@ If both tests work:
 
 ✅ RestrictorTray is working correctly
 
+If the restrictor does not move:
+
+➡ See **[[Troubleshooting]]**
+
 ---
 
 # Step 5 — Launch a 4-Way Game
@@ -91,7 +107,7 @@ When the game launches:
 
 The restrictor should automatically switch to:
 
-4-way
+**4-way**
 
 ---
 
@@ -103,9 +119,11 @@ After the game exits:
 
 The restrictor should return to:
 
-8-way
+**8-way**
 
-(This is the default exit mode.)
+(This is the configured **Global Exit Mode**.)
+
+(See: [[GUI Reference]])
 
 ---
 
@@ -115,9 +133,9 @@ RestrictorTray is now fully configured.
 
 From this point forward:
 
-- Launch games normally
-- Restrictor switching happens automatically
-- No further setup is required
+- Launch games normally  
+- Restrictor switching happens automatically  
+- No further setup is required  
 
 ---
 
@@ -125,19 +143,19 @@ From this point forward:
 
 Overrides allow you to manually force specific games to use:
 
-- 4-way
-- 8-way
+- 4-way  
+- 8-way  
 
 Overrides are commonly used for:
 
-- Custom ROMs
-- PC arcade-style games
-- RetroArch titles
-- TeknoParrot games
+- Custom ROMs  
+- PC arcade-style games  
+- RetroArch titles  
+- TeknoParrot games  
 
 See:
 
-➡ **Overrides Guide**
+➡ **[[Overrides Guide]]**
 
 ---
 
@@ -145,12 +163,17 @@ See:
 
 Continue to:
 
-➡ **MAME Setup**
-
+➡ **[[MAME Setup]]**  
 For advanced MAME configuration options.
 
 Or:
 
-➡ **Overrides Guide**
-
+➡ **[[Overrides Guide]]**  
 To configure custom game behavior.
+
+You may also continue to:
+
+- [[RetroArch Setup]]  
+- [[PC Games Setup]]  
+- [[TeknoParrot Setup]]  
+- [[GUI Reference]]
