@@ -186,15 +186,3 @@ Typical frontends include:
 RestrictorTray runs continuously in the background using lightweight polling.
 
 Typical CPU usage is extremely low and suitable for long-running arcade systems.
-
----
-
-# Need Help?
-
-If something isn't working:
-
-➡ Go to:
-
-**[[Troubleshooting]]**
-
-Most setup issues can be resolved quickly using that guide.
