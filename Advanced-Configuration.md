@@ -19,6 +19,10 @@ Always:
 
 Incorrect settings may prevent RestrictorTray from working properly.
 
+For general configuration options:
+
+➡ See **[[GUI Reference]]**
+
 ---
 
 # Logging Settings
@@ -61,6 +65,10 @@ You do not need logs.
 Safe to Change:
 
 Yes
+
+Logging is useful when troubleshooting issues.
+
+➡ See **[[Troubleshooting]]**
 
 ---
 
@@ -166,6 +174,10 @@ Safe to Change:
 
 Yes (advanced users)
 
+For standard setup:
+
+➡ See **[[MAME Setup]]**
+
 ---
 
 ## IgnoreFlags
@@ -220,6 +232,10 @@ Safe to Change:
 
 Yes (advanced users)
 
+See:
+
+➡ **[[RetroArch Setup]]**
+
 ---
 
 ## Enabled
@@ -271,6 +287,10 @@ You do not use PC-based games.
 Safe to Change:
 
 Yes
+
+See:
+
+➡ **[[PC Games Setup]]**
 
 ---
 
@@ -324,6 +344,10 @@ Safe to Change:
 
 Yes
 
+See:
+
+➡ **[[TeknoParrot Setup]]**
+
 ---
 
 ## ProcessNames
@@ -366,6 +390,10 @@ Overrides always take priority over default modes.
 Changing DefaultMode to 4-way may cause incorrect behavior in many games.
 
 Use overrides instead when possible.
+
+See:
+
+➡ **[[Overrides Guide]]**
 
 ---
 
@@ -438,6 +466,10 @@ Safe to Change:
 
 Yes
 
+See:
+
+➡ **[[RetroArch Setup]]**
+
 ---
 
 ## PCGames DefaultMode
@@ -467,6 +499,10 @@ Recommended:
 Safe to Change:
 
 Yes
+
+See:
+
+➡ **[[PC Games Setup]]**
 
 ---
 
@@ -498,6 +534,10 @@ Safe to Change:
 
 Yes
 
+See:
+
+➡ **[[TeknoParrot Setup]]**
+
 ---
 
 # Override Sections (Reference Only)
@@ -505,6 +545,10 @@ Yes
 These sections store overrides created through the GUI.
 
 Do not edit manually unless necessary.
+
+See:
+
+➡ **[[Overrides Guide]]**
 
 ---
 
@@ -572,7 +616,7 @@ Rebuild instead.
 
 See:
 
-➡ [MAME Setup](MAME-Setup)
+➡ **[[MAME Setup]]**
 
 ---
 
@@ -589,14 +633,26 @@ Most users:
 
 Should never need to modify this file.
 
+If troubleshooting:
+
+➡ See **[[Troubleshooting]]**
+
 ---
 
 # Next Steps
 
 Return to:
 
-➡ [GUI Reference](GUI-Reference)
+➡ **[[GUI Reference]]**
 
 Or:
 
-➡ [Troubleshooting](Troubleshooting)
+➡ **[[Troubleshooting]]**
+
+You may also continue to:
+
+- [[Overrides Guide]]  
+- [[MAME Setup]]  
+- [[RetroArch Setup]]  
+- [[PC Games Setup]]  
+- [[TeknoParrot Setup]]
