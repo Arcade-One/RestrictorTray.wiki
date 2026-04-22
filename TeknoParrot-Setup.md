@@ -4,7 +4,7 @@ RestrictorTray supports TeknoParrot by detecting launched game profiles.
 
 TeknoParrot games are identified using:
 
-Profile XML files
+**Profile XML files**
 
 Example:
 
@@ -45,6 +45,10 @@ This method allows reliable detection even when games use:
 
 The profile XML file uniquely identifies the game.
 
+For override setup:
+
+➡ See **[[Overrides Guide]]**
+
 ---
 
 # TeknoParrot Default Behavior
@@ -55,17 +59,25 @@ DefaultMode = 8-way
 
 Recommended value:
 
-8-way
+**8-way**
 
 Without overrides:
 
 All TeknoParrot games will run in:
 
-8-way mode
+**8-way mode**
 
 Only specific titles benefit from:
 
-4-way mode
+**4-way mode**
+
+Default system behavior is configurable in:
+
+**RestrictorTray.ini**
+
+See:
+
+➡ **[[Advanced Configuration]]**
 
 ---
 
@@ -75,11 +87,13 @@ To configure a TeknoParrot game:
 
 1. Open:
 
-Overrides section
+**Overrides section**
+
+(See: [[GUI Reference]])
 
 2. Set:
 
-Override Type → TeknoParrot
+Override Type → **TeknoParrot**
 
 3. Click:
 
@@ -102,17 +116,21 @@ The override will be saved automatically.
 
 No manual save is required.
 
+For full override instructions:
+
+➡ See **[[Overrides Guide]]**
+
 ---
 
 # Recommended TeknoParrot Workflow
 
 Most TeknoParrot games should run in:
 
-8-way mode
+**8-way mode**
 
 Only add RestrictorTray overrides for games that benefit from:
 
-4-way movement.
+**4-way movement**
 
 Typical examples:
 
@@ -130,7 +148,7 @@ A small number of overrides.
 
 RestrictorTray matches games using:
 
-Profile XML file names.
+**Profile XML file names**
 
 Example:
 
@@ -156,9 +174,9 @@ This allows reliable matching across different naming styles.
 
 TeknoParrot games often use:
 
-Loader executables  
-ELF-based game files  
-Multiple processes  
+- Loader executables  
+- ELF-based game files  
+- Multiple processes  
 
 Because of this:
 
@@ -166,11 +184,11 @@ Executable detection alone is unreliable.
 
 Profile detection provides:
 
-Accurate game identification.
+**Accurate game identification**
 
 This is why selecting:
 
-Profile XML files
+**Profile XML files**
 
 Is required for TeknoParrot overrides.
 
@@ -188,7 +206,7 @@ PacmanChomp.xml
 
 Recommended mode:
 
-4-way
+**4-way**
 
 Reason:
 
@@ -204,7 +222,7 @@ PacmanBattleRoyale.xml
 
 Recommended mode:
 
-4-way
+**4-way**
 
 Reason:
 
@@ -220,7 +238,7 @@ Do NOT require overrides.
 
 These should remain:
 
-8-way
+**8-way**
 
 Examples:
 
@@ -241,6 +259,10 @@ Under:
 [TeknoParrot_Overrides]
 
 Overrides are saved automatically.
+
+For advanced configuration details:
+
+➡ See **[[Advanced Configuration]]**
 
 ---
 
@@ -263,6 +285,8 @@ Possible causes:
 Fix:
 
 Delete the override and recreate it using the correct profile XML file.
+
+➡ See **[[Overrides Guide]]**
 
 ---
 
@@ -296,6 +320,10 @@ The log will show:
 
 The profile name used during launch.
 
+If needed:
+
+➡ See **[[Troubleshooting]]**
+
 ---
 
 # Performance Notes
@@ -308,18 +336,28 @@ Even with many overrides:
 
 Performance remains stable.
 
+For performance-related settings:
+
+➡ See **[[GUI Reference]]**
+
 ---
 
 # Next Steps
 
 Continue to:
 
-➡ [COM Configuration](COM-Configuration)
+➡ **[[COM Configuration]]**
 
 To configure hardware communication settings.
 
 Or:
 
-➡ [Troubleshooting](Troubleshooting)
+➡ **[[Troubleshooting]]**
 
 If detection problems occur.
+
+You may also continue to:
+
+- [[Overrides Guide]]  
+- [[GUI Reference]]  
+- [[Advanced Configuration]]
