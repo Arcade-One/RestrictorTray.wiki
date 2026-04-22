@@ -297,23 +297,3 @@ For reliable operation:
 Following these practices helps prevent communication problems.
 
 ---
-
-# Next Steps
-
-Continue to:
-
-➡ **[[Troubleshooting]]**
-
-If the restrictor is not responding.
-
-Or:
-
-➡ **[[GUI Reference]]**
-
-For detailed explanations of all GUI controls.
-
-You may also continue to:
-
-- [[Installation]]  
-- [[Quick Start]]  
-- [[Advanced Configuration]]
