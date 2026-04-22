@@ -354,3 +354,19 @@ RestrictorTray appears as an icon in the system tray.
 Double-click the tray icon to:
 
 Reopen the main window.
+
+---
+
+# Next Steps
+
+Continue to:
+
+➡ **MAME Setup**
+
+For detailed information about building the MAME database and automatic 4-way detection.
+
+Or:
+
+➡ **Overrides Guide**
+
+To learn how to manually configure game-specific restrictor behavior.
