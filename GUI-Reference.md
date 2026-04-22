@@ -399,24 +399,3 @@ Double-click the tray icon to:
 Reopen the main window.
 
 ---
-
-# Next Steps
-
-Continue to:
-
-➡ **[[MAME Setup]]**
-
-For detailed information about building the MAME database and automatic 4-way detection.
-
-Or:
-
-➡ **[[Overrides Guide]]**
-
-To learn how to manually configure game-specific restrictor behavior.
-
-You may also continue to:
-
-- [[RetroArch Setup]]  
-- [[PC Games Setup]]  
-- [[TeknoParrot Setup]]  
-- [[Advanced Configuration]]
