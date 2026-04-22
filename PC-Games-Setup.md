@@ -344,23 +344,3 @@ For performance-related settings:
 ➡ See **[[GUI Reference]]**
 
 ---
-
-# Next Steps
-
-Continue to:
-
-➡ **[[TeknoParrot Setup]]**
-
-To configure arcade-based PC systems.
-
-Or:
-
-➡ **[[COM Configuration]]**
-
-To configure hardware communication settings.
-
-You may also continue to:
-
-- [[Overrides Guide]]  
-- [[GUI Reference]]  
-- [[Troubleshooting]]
