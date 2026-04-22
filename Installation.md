@@ -210,12 +210,4 @@ This will guide you through:
 
 - Configuring MAME  
 - Rebuilding the XML database  
-- Running your first automatic switch  
-
-After Quick Start, you may continue to:
-
-- [[GUI Reference]]  
-- [[MAME Setup]]  
-- [[RetroArch Setup]]  
-- [[PC Games Setup]]  
-- [[TeknoParrot Setup]]
+- Running your first automatic switch
