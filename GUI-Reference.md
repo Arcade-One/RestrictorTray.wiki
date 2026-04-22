@@ -76,6 +76,10 @@ Most users should leave this at:
 
 Performance impact at the default setting is extremely low.
 
+For more performance-related information:
+
+➡ See **[[Troubleshooting]]**
+
 ---
 
 ## Start Minimized to Tray
@@ -112,6 +116,10 @@ Use the **Browse** button if:
 - You moved the TOS utility  
 - The path needs correction  
 
+For installation help:
+
+➡ See **[[Installation]]**
+
 ---
 
 # MAME
@@ -134,6 +142,10 @@ This path is used to:
 - Identify supported games  
 
 The selected path is saved automatically.
+
+For full setup instructions:
+
+➡ See **[[MAME Setup]]**
 
 ---
 
@@ -159,6 +171,10 @@ You should rebuild the XML:
 - After changing MAME versions  
 - If detection problems occur  
 
+If rebuild fails:
+
+➡ See **[[Troubleshooting]]**
+
 ---
 
 # Overrides
@@ -182,6 +198,10 @@ Available types:
 
 Select the appropriate system before adding an override.
 
+For full override instructions:
+
+➡ See **[[Overrides Guide]]**
+
 ---
 
 ## Add Override
@@ -200,6 +220,13 @@ Overrides can be used to:
 - Force 8-way mode  
 - Support custom games  
 - Support unsupported titles  
+
+Supported system setup:
+
+- [[MAME Setup]]  
+- [[RetroArch Setup]]  
+- [[PC Games Setup]]  
+- [[TeknoParrot Setup]]
 
 ---
 
@@ -232,6 +259,10 @@ COM48
 
 This helps prevent conflicts with other USB devices.
 
+For full configuration steps:
+
+➡ See **[[COM Configuration]]**
+
 ---
 
 ## Check Assigned COM Port
@@ -257,6 +288,10 @@ Use this to manually assign:
 COM48
 
 This ensures consistent communication with the restrictor.
+
+Detailed instructions:
+
+➡ See **[[COM Configuration]]**
 
 ---
 
@@ -290,6 +325,10 @@ Use this to:
 
 Confirm the restrictor returns correctly.
 
+If movement fails:
+
+➡ See **[[Troubleshooting]]**
+
 ---
 
 # Status (Bottom Area)
@@ -308,6 +347,10 @@ This section is useful when:
 - Troubleshooting problems  
 - Verifying configuration  
 - Monitoring rebuild progress  
+
+For interpreting errors:
+
+➡ See **[[Troubleshooting]]**
 
 ---
 
@@ -361,12 +404,19 @@ Reopen the main window.
 
 Continue to:
 
-➡ **MAME Setup**
+➡ **[[MAME Setup]]**
 
 For detailed information about building the MAME database and automatic 4-way detection.
 
 Or:
 
-➡ **Overrides Guide**
+➡ **[[Overrides Guide]]**
 
 To learn how to manually configure game-specific restrictor behavior.
+
+You may also continue to:
+
+- [[RetroArch Setup]]  
+- [[PC Games Setup]]  
+- [[TeknoParrot Setup]]  
+- [[Advanced Configuration]]
