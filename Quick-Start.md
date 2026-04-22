@@ -84,7 +84,7 @@ Start a known 4-way MAME game such as:
 
 - Pac-Man  
 - Donkey Kong  
-- Galaga  
+- Frogger  
 - Ms. Pac-Man  
 
 When the game launches:
@@ -121,7 +121,7 @@ From this point forward:
 
 ---
 
-# Optional — Add Game Overrides
+# Optional — Add Game Overrides (For Supported Systems)
 
 Overrides allow you to manually force specific games to use:
 
@@ -138,37 +138,6 @@ Overrides are commonly used for:
 See:
 
 ➡ **Overrides Guide**
-
----
-
-# Supported Systems Overview
-
-RestrictorTray supports:
-
-### MAME
-Uses the MAME XML database to detect 4-way games automatically.
-
-### RetroArch
-Defaults to 8-way, with optional per-game overrides.
-
-### PC Games
-Supports standard Windows `.exe` arcade-style games.
-
-### TeknoParrot
-Uses TeknoParrot profile XML detection.
-
----
-
-# What to Expect During Normal Use
-
-While RestrictorTray is running:
-
-- The program runs in the background
-- A tray icon remains visible
-- The GUI can be opened anytime
-- Restrictor switching happens automatically
-
-No user interaction is required during gameplay.
 
 ---
 
