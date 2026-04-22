@@ -6,10 +6,10 @@ If something is not working as expected, start here.
 
 Most problems are caused by:
 
-- Incorrect COM configuration
-- Missing overrides
-- MAME XML not built
-- Incorrect file selection
+- Incorrect COM configuration  
+- Missing overrides  
+- MAME XML not built  
+- Incorrect file selection  
 
 ---
 
@@ -30,11 +30,11 @@ Check the following.
 
 Go to:
 
-COM Configuration
+**COM Configuration**
 
 Click:
 
-Check Assigned COM Port
+**Check Assigned COM Port**
 
 Confirm:
 
@@ -42,11 +42,11 @@ COM Port field in RestrictorTray matches Windows.
 
 If not:
 
-Assign COM48 in Device Manager.
+Assign **COM48** in Device Manager.
 
 See:
 
-➡ [COM Configuration](COM-Configuration)
+➡ **[[COM Configuration]]**
 
 ---
 
@@ -54,11 +54,13 @@ See:
 
 Go to:
 
-General section
+**General section**
+
+(See: [[GUI Reference]])
 
 Confirm:
 
-TOS428 Installation Folder points to:
+**TOS428 Installation Folder** points to:
 
 tos428cl.exe  
 tos428cs.exe  
@@ -75,15 +77,19 @@ Browse
 
 Select the correct folder.
 
+See:
+
+➡ **[[Installation]]**
+
 ---
 
 ## Verify Device Connection
 
 Check:
 
-- USB cable connected
-- Device powered
-- Windows detected the device
+- USB cable connected  
+- Device powered  
+- Windows detected the device  
 
 You should see:
 
@@ -105,23 +111,23 @@ Check the following.
 
 Go to:
 
-MAME section
+**MAME section**
 
 Click:
 
-Rebuild XML
+**Rebuild XML**
 
 Wait for the rebuild to complete.
 
 This step is required after:
 
-- First setup
-- Updating MAME
-- Changing MAME versions
+- First setup  
+- Updating MAME  
+- Changing MAME versions  
 
 See:
 
-➡ [MAME Setup](MAME-Setup)
+➡ **[[MAME Setup]]**
 
 ---
 
@@ -143,15 +149,19 @@ Then:
 
 Rebuild XML.
 
+See:
+
+➡ **[[MAME Setup]]**
+
 ---
 
 ## ROM Not Recognized
 
 Possible causes:
 
-- Using non-standard ROM
-- Using renamed ROM
-- ROM not included in MAME database
+- Using non-standard ROM  
+- Using renamed ROM  
+- ROM not included in MAME database  
 
 Fix:
 
@@ -159,7 +169,7 @@ Add a manual override.
 
 See:
 
-➡ [Overrides Guide](Overrides-Guide)
+➡ **[[Overrides Guide]]**
 
 ---
 
@@ -177,7 +187,7 @@ Check:
 
 Most RetroArch games default to:
 
-8-way
+**8-way**
 
 Create an override for:
 
@@ -185,7 +195,7 @@ Create an override for:
 
 See:
 
-➡ [RetroArch Setup](RetroArch-Setup)
+➡ **[[RetroArch Setup]]**
 
 ---
 
@@ -198,6 +208,10 @@ Correct ROM file used when creating the override.
 If unsure:
 
 Delete and recreate the override.
+
+See:
+
+➡ **[[Overrides Guide]]**
 
 ---
 
@@ -227,11 +241,15 @@ If unsure:
 
 Launch the game and check:
 
-RestrictorTray log output.
+**RestrictorTray.log**
 
 This will show:
 
 The actual executable used.
+
+See:
+
+➡ **[[PC Games Setup]]**
 
 ---
 
@@ -246,6 +264,10 @@ Not:
 .lnk shortcut
 
 Shortcuts will not work.
+
+See:
+
+➡ **[[PC Games Setup]]**
 
 ---
 
@@ -273,6 +295,10 @@ Not:
 
 Executable file.
 
+See:
+
+➡ **[[TeknoParrot Setup]]**
+
 ---
 
 ## Profile Name Does Not Match
@@ -285,11 +311,15 @@ If unsure:
 
 Launch the game and check:
 
-RestrictorTray log output.
+**RestrictorTray.log**
 
 This will show:
 
 The profile name detected.
+
+See:
+
+➡ **[[TeknoParrot Setup]]**
 
 ---
 
@@ -305,15 +335,17 @@ Check:
 
 Go to:
 
-General section
+**General section**
+
+(See: [[GUI Reference]])
 
 Verify:
 
-Global Exit Mode = 8-way
+**Global Exit Mode = 8-way**
 
 Recommended value:
 
-8-way
+**8-way**
 
 ---
 
@@ -323,7 +355,7 @@ Some games leave processes running.
 
 Check:
 
-Task Manager
+**Task Manager**
 
 Confirm:
 
@@ -335,14 +367,18 @@ Game process has fully exited.
 
 Typical rebuild time:
 
-30–90 seconds
+**30–90 seconds**
 
 Longer times may indicate:
 
-- Slow storage device
-- Very large MAME installation
+- Slow storage device  
+- Very large MAME installation  
 
 This is normal during first setup.
+
+See:
+
+➡ **[[MAME Setup]]**
 
 ---
 
@@ -367,7 +403,11 @@ COM46
 
 Then:
 
-Update COM Port field in RestrictorTray.
+Update **COM Port field** in RestrictorTray.
+
+See:
+
+➡ **[[COM Configuration]]**
 
 ---
 
@@ -377,9 +417,9 @@ If no COM device appears:
 
 Possible causes:
 
-- USB cable disconnected
-- Driver issue
-- Hardware problem
+- USB cable disconnected  
+- Driver issue  
+- Hardware problem  
 
 Fix:
 
@@ -390,6 +430,10 @@ Wait for Windows detection.
 Then:
 
 Check Device Manager again.
+
+See:
+
+➡ **[[COM Configuration]]**
 
 ---
 
@@ -408,17 +452,21 @@ Check:
 
 Go to:
 
-General section
+**General section**
 
 Verify:
 
-Poll Interval = 250
+Poll Interval = **250**
 
 Recommended value:
 
-250
+**250**
 
 Large values may delay detection.
+
+See:
+
+➡ **[[GUI Reference]]**
 
 ---
 
@@ -432,6 +480,10 @@ If missing:
 
 Create one.
 
+See:
+
+➡ **[[Overrides Guide]]**
+
 ---
 
 # Log File Shows Errors
@@ -442,9 +494,9 @@ RestrictorTray.log
 
 This file contains:
 
-- Launch detection
-- Mode switching
-- Errors
+- Launch detection  
+- Mode switching  
+- Errors  
 
 Check the log if:
 
@@ -452,9 +504,13 @@ Unexpected behavior occurs.
 
 The log helps identify:
 
-- Wrong executable
-- Wrong profile
-- Detection failures
+- Wrong executable  
+- Wrong profile  
+- Detection failures  
+
+See:
+
+➡ **[[Advanced Configuration]]**
 
 ---
 
@@ -471,18 +527,28 @@ Try the following:
 
 Most issues are resolved using these steps.
 
+If problems continue:
+
+➡ See **[[Advanced Configuration]]**
+
 ---
 
 # Next Steps
 
 Return to:
 
-➡ [Quick Start](Quick-Start)
+➡ **[[Quick Start]]**
 
 To verify configuration.
 
 Or:
 
-➡ [GUI Reference](GUI-Reference)
+➡ **[[GUI Reference]]**
 
 For detailed explanations of all settings.
+
+You may also continue to:
+
+- [[MAME Setup]]  
+- [[Overrides Guide]]  
+- [[COM Configuration]]
