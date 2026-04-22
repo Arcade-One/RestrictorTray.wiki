@@ -364,23 +364,3 @@ For performance tuning:
 ➡ See **[[GUI Reference]]**
 
 ---
-
-# Next Steps
-
-Continue to:
-
-➡ **[[RetroArch Setup]]**
-
-To configure console systems.
-
-Or:
-
-➡ **[[PC Games Setup]]**
-
-To configure Windows-based games.
-
-You may also continue to:
-
-- [[TeknoParrot Setup]]  
-- [[GUI Reference]]  
-- [[Advanced Configuration]]
