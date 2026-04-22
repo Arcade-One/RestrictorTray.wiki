@@ -309,23 +309,3 @@ For performance tuning:
 ➡ See **[[GUI Reference]]**
 
 ---
-
-# Next Steps
-
-Continue to:
-
-➡ **[[Overrides Guide]]**
-
-To configure custom behavior for individual games.
-
-Or:
-
-➡ **[[RetroArch Setup]]**
-
-To configure support for additional systems.
-
-You may also continue to:
-
-- [[PC Games Setup]]  
-- [[TeknoParrot Setup]]  
-- [[GUI Reference]]
