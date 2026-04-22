@@ -141,8 +141,6 @@ Inside:
 
 **COM Configuration**
 
-(See: [[COM Configuration]])
-
 If COM48 is not selected:
 
 Enter:
