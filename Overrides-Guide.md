@@ -40,16 +40,25 @@ Pac-Man Museum+ → 4-way
 
 Overrides are available for:
 
-- MAME
-- RetroArch
-- PC Games
-- TeknoParrot
+- MAME  
+- RetroArch  
+- PC Games  
+- TeknoParrot  
 
 You can select the override type using:
 
-Override Type dropdown
+**Override Type dropdown**
+
+(See: [[GUI Reference]])
 
 Each system stores overrides separately.
+
+System-specific setup guides:
+
+- [[MAME Setup]]  
+- [[RetroArch Setup]]  
+- [[PC Games Setup]]  
+- [[TeknoParrot Setup]]
 
 ---
 
@@ -87,13 +96,17 @@ The override is saved automatically.
 
 No manual save is required.
 
+Full GUI instructions:
+
+➡ See **[[GUI Reference]]**
+
 ---
 
 # Editing an Override
 
 To modify an existing override:
 
-1. Select the override from the list
+1. Select the override from the list  
 2. Click:
 
 Edit
@@ -112,10 +125,10 @@ Changes are saved automatically.
 
 To remove an override:
 
-1. Select the override
+1. Select the override  
 2. Click:
 
-Delete
+Delete  
 
 The override will be removed immediately.
 
@@ -127,8 +140,8 @@ Overrides store:
 
 Two values:
 
-- Original Name
-- Normalized Name
+- Original Name  
+- Normalized Name  
 
 Example:
 
@@ -142,9 +155,9 @@ pacmanmuseum
 
 Normalization allows RestrictorTray to:
 
-Match games reliably  
-Ignore punctuation  
-Ignore capitalization
+- Match games reliably  
+- Ignore punctuation  
+- Ignore capitalization  
 
 This improves detection accuracy.
 
@@ -202,6 +215,10 @@ Add:
 
 PC Games override → 4-way
 
+See:
+
+➡ [[PC Games Setup]]
+
 ---
 
 ## Override for TeknoParrot
@@ -217,6 +234,10 @@ PacmanChomp.xml
 Add:
 
 TeknoParrot override → 4-way
+
+See:
+
+➡ [[TeknoParrot Setup]]
 
 ---
 
@@ -238,6 +259,10 @@ Each system has its own section:
 
 Overrides are saved automatically.
 
+For advanced configuration:
+
+➡ See **[[Advanced Configuration]]**
+
 ---
 
 # Override Priority Order
@@ -246,11 +271,15 @@ Overrides always take priority.
 
 Detection order:
 
-1. Override match
-2. Automatic database match
-3. System default mode
+1. Override match  
+2. Automatic database match  
+3. System default mode  
 
 This ensures manual settings always win.
+
+For automatic detection details:
+
+➡ See **[[MAME Setup]]**
 
 ---
 
@@ -305,14 +334,18 @@ If an override does not work:
 
 Check:
 
-- Correct system selected
-- Correct file selected
-- Mode set properly
-- Game launches through supported emulator
+- Correct system selected  
+- Correct file selected  
+- Mode set properly  
+- Game launches through supported emulator  
 
 Then:
 
 Restart RestrictorTray.
+
+If problems continue:
+
+➡ See **[[Troubleshooting]]**
 
 ---
 
@@ -326,18 +359,28 @@ Hundreds of overrides
 
 Performance remains fast.
 
+For performance tuning:
+
+➡ See **[[GUI Reference]]**
+
 ---
 
 # Next Steps
 
 Continue to:
 
-➡ [RetroArch Setup](RetroArch-Setup)
+➡ **[[RetroArch Setup]]**
 
 To configure console systems.
 
 Or:
 
-➡ [PC Games Setup](PC-Games-Setup)
+➡ **[[PC Games Setup]]**
 
 To configure Windows-based games.
+
+You may also continue to:
+
+- [[TeknoParrot Setup]]  
+- [[GUI Reference]]  
+- [[Advanced Configuration]]
