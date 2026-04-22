@@ -36,13 +36,17 @@ Then:
 
 Most RetroArch games use:
 
-8-way mode
+**8-way mode**
 
 Only a small number of games require:
 
-4-way mode
+**4-way mode**
 
 These are typically arcade-style titles.
+
+For override setup:
+
+➡ See **[[Overrides Guide]]**
 
 ---
 
@@ -54,7 +58,7 @@ DefaultMode = 8-way
 
 Recommended value:
 
-8-way
+**8-way**
 
 This ensures compatibility with most console games.
 
@@ -62,7 +66,15 @@ Without overrides:
 
 All RetroArch games will run in:
 
-8-way mode
+**8-way mode**
+
+Default system behavior is configurable in:
+
+**RestrictorTray.ini**
+
+See:
+
+➡ **[[Advanced Configuration]]**
 
 ---
 
@@ -70,10 +82,10 @@ All RetroArch games will run in:
 
 Overrides are recommended for:
 
-- Pac-Man ports
-- Donkey Kong ports
-- Frogger ports
-- Other classic arcade conversions
+- Pac-Man ports  
+- Donkey Kong ports  
+- Frogger ports  
+- Other classic arcade conversions  
 
 Many console versions of arcade games still benefit from 4-way restrictors.
 
@@ -91,11 +103,13 @@ To create a RetroArch override:
 
 1. Go to:
 
-Overrides section
+**Overrides section**
+
+(See: [[GUI Reference]])
 
 2. Set:
 
-Override Type → RetroArch
+Override Type → **RetroArch**
 
 3. Click:
 
@@ -116,13 +130,17 @@ or
 
 The override will be saved automatically.
 
+For full instructions:
+
+➡ See **[[Overrides Guide]]**
+
 ---
 
 # How RetroArch Game Names Are Matched
 
 RestrictorTray uses:
 
-Normalized file names
+**Normalized file names**
 
 This allows matching even when ROM names contain:
 
@@ -149,13 +167,13 @@ This ensures reliable detection.
 
 Most RetroArch games should use:
 
-8-way mode
+**8-way mode**
 
 This is the default behavior.
 
 Only add RestrictorTray overrides for games that benefit from:
 
-4-way movement
+**4-way movement**
 
 Typical examples:
 
@@ -183,17 +201,17 @@ Any RetroArch core.
 
 Examples:
 
-NES  
-SNES  
-Genesis  
-Game Boy  
-Game Boy Advance  
+- NES  
+- SNES  
+- Genesis  
+- Game Boy  
+- Game Boy Advance  
 
 Core selection does not affect restrictor behavior.
 
 Only:
 
-ROM name matching matters.
+**ROM name matching matters.**
 
 ---
 
@@ -209,12 +227,14 @@ Check the following:
 
 Possible causes:
 
-- No override exists
-- Incorrect override file selected
+- No override exists  
+- Incorrect override file selected  
 
 Fix:
 
 Create a RetroArch override.
+
+➡ See **[[Overrides Guide]]**
 
 ---
 
@@ -222,13 +242,15 @@ Create a RetroArch override.
 
 Possible causes:
 
-- Wrong ROM selected
-- Duplicate override
-- Incorrect override type
+- Wrong ROM selected  
+- Duplicate override  
+- Incorrect override type  
 
 Fix:
 
 Delete and recreate the override.
+
+➡ See **[[Overrides Guide]]**
 
 ---
 
@@ -236,12 +258,18 @@ Delete and recreate the override.
 
 Possible causes:
 
-- ROM renamed unexpectedly
-- Override created from different file version
+- ROM renamed unexpectedly  
+- Override created from different file version  
 
 Fix:
 
 Re-add the override using the correct ROM file.
+
+---
+
+If problems persist:
+
+➡ See **[[Troubleshooting]]**
 
 ---
 
@@ -255,18 +283,28 @@ Overrides are checked instantly.
 
 Performance impact is minimal.
 
+For performance tuning:
+
+➡ See **[[GUI Reference]]**
+
 ---
 
 # Next Steps
 
 Continue to:
 
-➡ [PC Games Setup](PC-Games-Setup)
+➡ **[[PC Games Setup]]**
 
 To configure Windows-based games.
 
 Or:
 
-➡ [TeknoParrot Setup](TeknoParrot-Setup)
+➡ **[[TeknoParrot Setup]]**
 
 To configure arcade-based PC systems.
+
+You may also continue to:
+
+- [[Overrides Guide]]  
+- [[GUI Reference]]  
+- [[Advanced Configuration]]
