@@ -3,7 +3,6 @@
 - [[Installation]]
 - [[Quick Start]]
 - [[GUI Reference]]
-- [[Advanced Configuration]]
 
 - [[MAME Setup]]
 - [[RetroArch Setup]]
@@ -14,3 +13,4 @@
 - [[COM Configuration]]
 
 - [[Troubleshooting]]
+- [[Advanced Configuration]]
