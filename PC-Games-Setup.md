@@ -6,10 +6,10 @@ This allows automatic restrictor switching for modern PC games that benefit from
 
 Examples include:
 
-- PAC-MAN Championship Edition
-- PAC-MAN 256
-- Pac-Man Museum+
-- Other arcade-style PC titles
+- PAC-MAN Championship Edition  
+- PAC-MAN 256  
+- Pac-Man Museum+  
+- Other arcade-style PC titles  
 
 PC Games support is override-based.
 
@@ -37,18 +37,22 @@ PAC-MAN256.exe
 
 Then:
 
-1. The name is normalized
-2. Overrides are checked
-3. If a match exists → override mode is applied
-4. If no match exists → system default mode is used
+1. The name is normalized  
+2. Overrides are checked  
+3. If a match exists → override mode is applied  
+4. If no match exists → system default mode is used  
 
 Most PC games use:
 
-8-way mode
+**8-way mode**
 
 Only specific games benefit from:
 
-4-way mode
+**4-way mode**
+
+For override setup:
+
+➡ See **[[Overrides Guide]]**
 
 ---
 
@@ -58,11 +62,13 @@ To configure a PC game:
 
 1. Open:
 
-Overrides section
+**Overrides section**
+
+(See: [[GUI Reference]])
 
 2. Set:
 
-Override Type → PC Games
+Override Type → **PC Games**
 
 3. Click:
 
@@ -85,17 +91,21 @@ The override will be saved automatically.
 
 No manual save is required.
 
+For full override instructions:
+
+➡ See **[[Overrides Guide]]**
+
 ---
 
 # Recommended PC Game Workflow
 
 Most PC games should run in:
 
-8-way mode
+**8-way mode**
 
 Only add RestrictorTray overrides for games that benefit from:
 
-4-way movement.
+**4-way movement**
 
 Typical examples:
 
@@ -113,7 +123,7 @@ A small number of overrides.
 
 RestrictorTray matches games using:
 
-Executable file names.
+**Executable file names**
 
 Example:
 
@@ -159,7 +169,7 @@ PAC-MAN256.exe
 
 Recommended mode:
 
-4-way
+**4-way**
 
 Reason:
 
@@ -175,7 +185,7 @@ PacManMuseum+.exe
 
 Recommended mode:
 
-4-way
+**4-way**
 
 Reason:
 
@@ -197,7 +207,7 @@ Examples:
 
 These should remain:
 
-8-way
+**8-way**
 
 ---
 
@@ -255,6 +265,10 @@ Under:
 
 Overrides are saved automatically.
 
+For advanced configuration details:
+
+➡ See **[[Advanced Configuration]]**
+
 ---
 
 # Troubleshooting PC Game Detection
@@ -269,13 +283,15 @@ Check the following:
 
 Possible causes:
 
-- Override not created
-- Wrong executable selected
-- Incorrect mode assigned
+- Override not created  
+- Wrong executable selected  
+- Incorrect mode assigned  
 
 Fix:
 
 Delete the override and recreate it using the correct executable.
+
+➡ See **[[Overrides Guide]]**
 
 ---
 
@@ -293,6 +309,10 @@ RestrictorTray log output
 
 This will reveal the actual executable name.
 
+If needed:
+
+➡ See **[[Troubleshooting]]**
+
 ---
 
 ## Game Always Uses 8-Way
@@ -304,6 +324,8 @@ No override exists.
 Fix:
 
 Create a PC Games override.
+
+➡ See **[[Overrides Guide]]**
 
 ---
 
@@ -317,18 +339,28 @@ Even with many overrides:
 
 Performance remains stable.
 
+For performance-related settings:
+
+➡ See **[[GUI Reference]]**
+
 ---
 
 # Next Steps
 
 Continue to:
 
-➡ [TeknoParrot Setup](TeknoParrot-Setup)
+➡ **[[TeknoParrot Setup]]**
 
 To configure arcade-based PC systems.
 
 Or:
 
-➡ [COM Configuration](COM-Configuration)
+➡ **[[COM Configuration]]**
 
 To configure hardware communication settings.
+
+You may also continue to:
+
+- [[Overrides Guide]]  
+- [[GUI Reference]]  
+- [[Troubleshooting]]
