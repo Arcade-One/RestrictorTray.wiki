@@ -202,7 +202,7 @@ Check Assigned COM Port
 
 Then confirm:
 
-COM Port matches Windows.
+COM Port field in RestrictorTray matches Windows.
 
 ---
 
