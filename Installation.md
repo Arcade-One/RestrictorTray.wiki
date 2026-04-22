@@ -55,7 +55,7 @@ Please select the folder where you installed the TOS428 command line utility.
 
 Click:
 
-**Browse**
+**OK**
 
 Then select:
 
