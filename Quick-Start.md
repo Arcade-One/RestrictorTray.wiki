@@ -158,22 +158,3 @@ See:
 ➡ **[[Overrides Guide]]**
 
 ---
-
-# Next Steps
-
-Continue to:
-
-➡ **[[MAME Setup]]**  
-For advanced MAME configuration options.
-
-Or:
-
-➡ **[[Overrides Guide]]**  
-To configure custom game behavior.
-
-You may also continue to:
-
-- [[RetroArch Setup]]  
-- [[PC Games Setup]]  
-- [[TeknoParrot Setup]]  
-- [[GUI Reference]]
