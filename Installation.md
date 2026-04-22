@@ -110,7 +110,7 @@ This will open Device Manager.
 
 **Ports (COM & LPT)**
 
-2. Locate the device matching the COM port shown earlier  
+2. Locate the device matching the COM port you noted in Step 4  
    (Example: USB Serial Device (COM5))
 
 3. Right-click the correct device → Properties  
