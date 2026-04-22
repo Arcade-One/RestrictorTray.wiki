@@ -24,10 +24,14 @@ mame64.exe
 
 After selecting the executable:
 
-- The path is saved automatically
-- The executable is used to build the 4-way game database
+- The path is saved automatically  
+- The executable is used to build the 4-way game database  
 
 You only need to select the MAME executable once.
+
+If you have not completed initial setup:
+
+➡ See **[[Quick Start]]**
 
 ---
 
@@ -43,10 +47,10 @@ Rebuild XML
 
 RestrictorTray will:
 
-1. Run MAME with the -listxml command
-2. Scan all supported games
-3. Identify games that use 4-way joysticks
-4. Save the results internally
+1. Run MAME with the `-listxml` command  
+2. Scan all supported games  
+3. Identify games that use 4-way joysticks  
+4. Save the results internally  
 
 During this process:
 
@@ -58,9 +62,13 @@ Typical rebuild time:
 
 This depends on:
 
-- CPU speed
-- MAME version
-- Number of supported games
+- CPU speed  
+- MAME version  
+- Number of supported games  
+
+If rebuilding fails:
+
+➡ See **[[Troubleshooting]]**
 
 ---
 
@@ -68,17 +76,17 @@ This depends on:
 
 The database stores:
 
-- All known 4-way MAME games
-- Game names (ROM names)
-- Required restrictor mode
+- All known 4-way MAME games  
+- Game names (ROM names)  
+- Required restrictor mode  
 
 Most MAME games use:
 
-8-way mode
+**8-way mode**
 
 Only specific games use:
 
-4-way mode
+**4-way mode**
 
 Examples of common 4-way games:
 
@@ -96,16 +104,16 @@ These games require strict directional movement and benefit from 4-way restricto
 
 You should rebuild the XML database:
 
-- After updating MAME
-- After switching to a different MAME version
-- If 4-way detection stops working
-- After replacing your MAME executable
+- After updating MAME  
+- After switching to a different MAME version  
+- If 4-way detection stops working  
+- After replacing your MAME executable  
 
 You do NOT need to rebuild XML:
 
-- After normal gameplay
-- After restarting RestrictorTray
-- After adding overrides
+- After normal gameplay  
+- After restarting RestrictorTray  
+- After adding overrides  
 
 ---
 
@@ -121,16 +129,20 @@ mame64.exe pacman
 
 RestrictorTray then:
 
-1. Looks up the ROM name
-2. Checks if it exists in the 4-way database
-3. Sets the restrictor accordingly
+1. Looks up the ROM name  
+2. Checks if it exists in the 4-way database  
+3. Sets the restrictor accordingly  
 
 If the ROM is:
 
-Found in the database → 4-way  
-Not found → uses the MAME default mode (normally 8-way)
+Found in the database → **4-way**  
+Not found → Uses the **MAME Default Mode** (normally 8-way)
 
 Overrides always take priority over automatic detection.
+
+For override configuration:
+
+➡ See **[[Overrides Guide]]**
 
 ---
 
@@ -140,15 +152,23 @@ MAME uses its own default restrictor mode when a game is not listed as a 4-way t
 
 Typical value:
 
-8-way
+**8-way**
 
 Recommended value:
 
-8-way
+**8-way**
 
 This ensures compatibility with most arcade games.
 
 Overrides can change behavior for specific titles.
+
+This value is configurable in:
+
+**RestrictorTray.ini**
+
+See:
+
+➡ **[[Advanced Configuration]]**
 
 ---
 
@@ -156,7 +176,7 @@ Overrides can change behavior for specific titles.
 
 RestrictorTray identifies games using:
 
-ROM names
+**ROM names**
 
 Not game titles.
 
@@ -170,6 +190,10 @@ pacman
 
 This distinction is important when working with overrides.
 
+For override instructions:
+
+➡ See **[[Overrides Guide]]**
+
 ---
 
 # Using Overrides with MAME
@@ -178,19 +202,19 @@ Overrides allow you to manually force restrictor behavior.
 
 Common uses:
 
-- ROM hacks
-- Custom builds
-- Homebrew games
-- Special configurations
+- ROM hacks  
+- Custom builds  
+- Homebrew games  
+- Special configurations  
 
 Overrides take priority over:
 
-- Automatic detection
-- Default mode
+- Automatic detection  
+- Default mode  
 
 See:
 
-➡ **Overrides Guide**
+➡ **[[Overrides Guide]]**
 
 ---
 
@@ -218,13 +242,15 @@ Check the following:
 
 Possible causes:
 
-- Incorrect MAME path
-- Missing MAME executable
-- MAME version mismatch
+- Incorrect MAME path  
+- Missing MAME executable  
+- MAME version mismatch  
 
 Fix:
 
 Re-select the MAME executable and rebuild XML.
+
+➡ See **[[Troubleshooting]]**
 
 ---
 
@@ -232,13 +258,17 @@ Re-select the MAME executable and rebuild XML.
 
 Possible causes:
 
-- XML database outdated
-- ROM name mismatch
-- Override conflict
+- XML database outdated  
+- ROM name mismatch  
+- Override conflict  
 
 Fix:
 
 Rebuild XML.
+
+Or:
+
+➡ See **[[Overrides Guide]]**
 
 ---
 
@@ -246,13 +276,21 @@ Rebuild XML.
 
 Possible causes:
 
-- Exit mode setting incorrect
+- Exit mode setting incorrect  
 
 Fix:
 
 Verify:
 
-Global Exit Mode = 8-way
+**Global Exit Mode = 8-way**
+
+This setting is found in:
+
+**General section**
+
+See:
+
+➡ **[[GUI Reference]]**
 
 ---
 
@@ -266,18 +304,28 @@ Game detection is extremely fast.
 
 RestrictorTray performance impact is minimal.
 
+For performance tuning:
+
+➡ See **[[GUI Reference]]**
+
 ---
 
 # Next Steps
 
 Continue to:
 
-➡ **Overrides Guide**
+➡ **[[Overrides Guide]]**
 
 To configure custom behavior for individual games.
 
 Or:
 
-➡ **RetroArch Setup**
+➡ **[[RetroArch Setup]]**
 
 To configure support for additional systems.
+
+You may also continue to:
+
+- [[PC Games Setup]]  
+- [[TeknoParrot Setup]]  
+- [[GUI Reference]]
