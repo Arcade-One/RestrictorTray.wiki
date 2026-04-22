@@ -26,8 +26,8 @@ https://thunderjoystick.com/products/GRS-TOS/tos428cl_setup.zip
 
 After downloading:
 
-1. Extract the ZIP file
-2. Run the installer
+1. Extract the ZIP file  
+2. Run the installer  
 3. Install to the default location:
 
 C:\Program Files (x86)\tos428cl\
@@ -38,28 +38,47 @@ This location is recommended.
 
 # Step 2 — Connect the Restrictor
 
-1. Connect the **GRS TOS Switchable 4-to-8-Way Restrictor** to your PC
-2. Windows will automatically install drivers
-3. Wait until installation completes
+1. Connect the **GRS TOS Switchable 4-to-8-Way Restrictor** to your PC  
+2. Windows will automatically install drivers  
+3. Wait until installation completes  
 
 ---
 
-# Step 3 — Assign COM48 (Recommended)
+# Step 3 — First Launch Setup
 
-RestrictorTray recommends assigning the restrictor to:
+When RestrictorTray runs for the first time:
 
-**COM48**
+You will see:
 
-This helps prevent conflicts with other USB devices.
+First launch detected.  
+Please select the folder where you installed the TOS428 command line utility.
 
-## To change the COM port:
+Click:
 
-1. Open RestrictorTray
-2. Go to:
+**Browse**
+
+Then select:
+
+C:\Program Files (x86)\tos428cl\
+
+RestrictorTray will automatically configure:
+
+- tos428cl.exe  
+- tos428cs.exe  
+
+No manual editing required.
+
+---
+
+# Step 4 — Confirm COM Port in RestrictorTray
+
+Open RestrictorTray.
+
+Go to:
 
 **COM Configuration**
 
-3. Click:
+Click:
 
 **Check Assigned COM Port**
 
@@ -67,7 +86,17 @@ This will display the COM port currently assigned by Windows.
 
 Make note of this COM number — you will use it to identify the correct device in Device Manager.
 
-4. Click:
+---
+
+# Step 5 — Assign COM48 in Device Manager (Recommended)
+
+RestrictorTray recommends assigning the restrictor to:
+
+**COM48**
+
+This helps prevent conflicts with other USB devices.
+
+Click:
 
 **Change Assigned COM Port**
 
@@ -96,56 +125,13 @@ COM Port Number → COM48
 
 6. Click OK  
 
-7. Close Device Manager
+7. Close Device Manager  
 
 ---
 
-# Step 4 — First Launch Setup
+# Step 6 — Set COM Port in RestrictorTray
 
-When RestrictorTray runs for the first time:
-
-You will see:
-
-First launch detected.  
-Please select the folder where you installed the TOS428 command line utility.
-
-Click:
-
-**Browse**
-
-Then select:
-
-C:\Program Files (x86)\tos428cl\
-
-RestrictorTray will automatically configure:
-
-- tos428cl.exe
-- tos428cs.exe
-
-No manual editing required.
-
----
-
-# Step 5 — Verify Communication
-
-After setup:
-
-Open RestrictorTray.
-
-Use:
-
-**Test 4-Way**  
-**Test 8-Way**
-
-The restrictor should physically switch positions.
-
-If it does:
-
-✅ Installation successful
-
----
-
-# Step 6 — Confirm COM Port in RestrictorTray
+Return to RestrictorTray.
 
 Confirm:
 
@@ -164,6 +150,25 @@ COM48
 Click:
 
 **Save Settings**
+
+---
+
+# Step 7 — Verify Communication
+
+After setup:
+
+Open RestrictorTray.
+
+Use:
+
+**Test 4-Way**  
+**Test 8-Way**
+
+The restrictor should physically switch positions.
+
+If it does:
+
+✅ Installation successful
 
 ---
 
@@ -199,6 +204,6 @@ Continue to:
 
 This will guide you through:
 
-- Configuring MAME
-- Rebuilding the XML database
+- Configuring MAME  
+- Rebuilding the XML database  
 - Running your first automatic switch
