@@ -341,23 +341,3 @@ For performance-related settings:
 ➡ See **[[GUI Reference]]**
 
 ---
-
-# Next Steps
-
-Continue to:
-
-➡ **[[COM Configuration]]**
-
-To configure hardware communication settings.
-
-Or:
-
-➡ **[[Troubleshooting]]**
-
-If detection problems occur.
-
-You may also continue to:
-
-- [[Overrides Guide]]  
-- [[GUI Reference]]  
-- [[Advanced Configuration]]
