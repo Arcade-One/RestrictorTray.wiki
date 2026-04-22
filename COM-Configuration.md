@@ -6,9 +6,13 @@ Correct COM configuration is required for the restrictor to function properly.
 
 RestrictorTray recommends assigning the restrictor to:
 
-COM48
+**COM48**
 
 This helps prevent conflicts with other USB devices.
+
+For first-time setup instructions:
+
+➡ See **[[Installation]]**
 
 ---
 
@@ -16,7 +20,7 @@ This helps prevent conflicts with other USB devices.
 
 The GRS TOS Switchable 4-to-8-Way Restrictor appears in Windows as a:
 
-USB Serial Device
+**USB Serial Device**
 
 Windows assigns a COM number automatically when the device is connected.
 
@@ -34,7 +38,7 @@ The **COM Port** field specifies which COM port RestrictorTray uses.
 
 Recommended value:
 
-COM48
+**COM48**
 
 Example:
 
@@ -44,21 +48,27 @@ If this value does not match the device's assigned COM port:
 
 The restrictor will not respond.
 
+This field is located in:
+
+**COM Configuration section**
+
+(See: [[GUI Reference]])
+
 ---
 
 # Check Assigned COM Port
 
 Button:
 
-Check Assigned COM Port
+**Check Assigned COM Port**
 
 This button displays the COM port currently assigned by Windows.
 
 Use this to:
 
-- Identify which COM port Windows assigned
-- Confirm the device is detected
-- Prepare to change the COM port if needed
+- Identify which COM port Windows assigned  
+- Confirm the device is detected  
+- Prepare to change the COM port if needed  
 
 Example result:
 
@@ -72,15 +82,17 @@ Make note of this value before opening Device Manager.
 
 Button:
 
-Change Assigned COM Port
+**Change Assigned COM Port**
 
 This button opens:
 
-Device Manager
+**Device Manager**
 
 Use this to manually change the assigned COM port to:
 
-COM48
+**COM48**
+
+Full step-by-step instructions are provided below.
 
 ---
 
@@ -88,13 +100,13 @@ COM48
 
 After clicking:
 
-Change Assigned COM Port
+**Change Assigned COM Port**
 
 Follow these steps:
 
 1. Expand:
 
-Ports (COM & LPT)
+**Ports (COM & LPT)**
 
 2. Locate:
 
@@ -108,15 +120,15 @@ USB Serial Device (COM5)
 
 4. Open:
 
-Port Settings tab
+**Port Settings tab**
 
 5. Click:
 
-Advanced
+**Advanced**
 
 6. Change:
 
-COM Port Number → COM48
+COM Port Number → **COM48**
 
 7. Click OK
 
@@ -126,11 +138,11 @@ Return to RestrictorTray.
 
 Confirm:
 
-COM Port = COM48
+**COM Port = COM48**
 
 Click:
 
-Save Settings
+**Save Settings**
 
 ---
 
@@ -138,10 +150,10 @@ Save Settings
 
 Using COM48 helps avoid conflicts with:
 
-- Light guns
-- Serial adapters
-- Arduino-based devices
-- Other USB serial devices
+- Light guns  
+- Serial adapters  
+- Arduino-based devices  
+- Other USB serial devices  
 
 Many arcade systems contain multiple COM devices.
 
@@ -153,10 +165,10 @@ Using a high COM number reduces collision risk.
 
 You may need to reassign the COM port if:
 
-- The restrictor stops responding
-- A new USB device changes COM assignments
-- Windows assigns a different COM number
-- The restrictor is moved to a different USB port
+- The restrictor stops responding  
+- A new USB device changes COM assignments  
+- Windows assigns a different COM number  
+- The restrictor is moved to a different USB port  
 
 After changing USB ports:
 
@@ -170,14 +182,20 @@ After setting the COM port:
 
 Use:
 
-Test 4-Way  
-Test 8-Way
+**Test 4-Way**  
+**Test 8-Way**
 
 The restrictor should move when each button is pressed.
 
 If the restrictor moves correctly:
 
-Communication is working.
+✅ Communication is working.
+
+These test buttons are located in:
+
+**Restrictor Test section**
+
+(See: [[GUI Reference]])
 
 ---
 
@@ -189,20 +207,24 @@ Communication is working.
 
 Possible causes:
 
-- Incorrect COM port
-- Device not connected
-- COM conflict
-- Driver problem
+- Incorrect COM port  
+- Device not connected  
+- COM conflict  
+- Driver problem  
 
 Fix:
 
 Use:
 
-Check Assigned COM Port
+**Check Assigned COM Port**
 
 Then confirm:
 
-COM Port field in RestrictorTray matches Windows.
+**COM Port field in RestrictorTray matches Windows.**
+
+If needed:
+
+➡ See **[[Troubleshooting]]**
 
 ---
 
@@ -223,7 +245,9 @@ COM46
 
 Then update:
 
-COM Port field in RestrictorTray.
+**COM Port field in RestrictorTray**
+
+(See: [[GUI Reference]])
 
 ---
 
@@ -238,6 +262,10 @@ Fix:
 Disconnect and reconnect the USB cable.
 
 Wait for Windows to detect the device.
+
+If problems persist:
+
+➡ See **[[Troubleshooting]]**
 
 ---
 
@@ -261,10 +289,10 @@ Reassign the COM port again.
 
 For reliable operation:
 
-- Always use the same USB port
-- Assign COM48 once
-- Avoid changing USB ports
-- Verify COM settings after hardware changes
+- Always use the same USB port  
+- Assign COM48 once  
+- Avoid changing USB ports  
+- Verify COM settings after hardware changes  
 
 Following these practices helps prevent communication problems.
 
@@ -274,12 +302,18 @@ Following these practices helps prevent communication problems.
 
 Continue to:
 
-➡ [Troubleshooting](Troubleshooting)
+➡ **[[Troubleshooting]]**
 
 If the restrictor is not responding.
 
 Or:
 
-➡ [GUI Reference](GUI-Reference)
+➡ **[[GUI Reference]]**
 
 For detailed explanations of all GUI controls.
+
+You may also continue to:
+
+- [[Installation]]  
+- [[Quick Start]]  
+- [[Advanced Configuration]]
