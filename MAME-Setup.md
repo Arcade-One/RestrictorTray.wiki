@@ -191,12 +191,6 @@ You do not need to manage this file manually.
 
 # Troubleshooting MAME Detection
 
-If automatic switching does not work:
-
-Check the following:
-
----
-
 ## XML Rebuild Fails
 
 Possible causes:
