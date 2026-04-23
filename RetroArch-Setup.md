@@ -11,45 +11,6 @@ RetroArch uses:
 
 ---
 
-# How RetroArch Support Works
-
-When a RetroArch game launches:
-
-RestrictorTray reads:
-
-- The ROM file name
-- The loaded core (if present)
-
-Example launch:
-
-retroarch.exe "Pac-Man (USA).nes"
-
-RestrictorTray extracts:
-
-Pac-Man (USA).nes
-
-Then:
-
-- The name is normalized
-- Overrides are checked
-- If no override exists → system default mode is used
-
-Most RetroArch games use:
-
-**8-way mode**
-
-Only a small number of games require:
-
-**4-way mode**
-
-These are typically arcade-style titles.
-
-For override setup:
-
-➡ See **[[Overrides Guide]]**
-
----
-
 # RetroArch Default Behavior
 
 RetroArch uses:
@@ -163,36 +124,6 @@ This ensures reliable detection.
 
 ---
 
-# Recommended RetroArch Workflow
-
-Most RetroArch games should use:
-
-**8-way mode**
-
-This is the default behavior.
-
-Only add RestrictorTray overrides for games that benefit from:
-
-**4-way movement**
-
-Typical examples:
-
-- Pac-Man ports  
-- Ms. Pac-Man ports  
-- Donkey Kong ports  
-- Frogger ports  
-
-Most users only need:
-
-A small number of overrides.
-
-Important:
-
-RestrictorTray overrides are separate from RetroArch overrides.  
-RetroArch core overrides and game overrides do not affect restrictor behavior.
-
----
-
 # RetroArch Core Compatibility
 
 RestrictorTray works with:
@@ -270,21 +201,5 @@ Re-add the override using the correct ROM file.
 If problems persist:
 
 ➡ See **[[Troubleshooting]]**
-
----
-
-# Performance Notes
-
-RetroArch detection is fast.
-
-No database scanning is required.
-
-Overrides are checked instantly.
-
-Performance impact is minimal.
-
-For performance tuning:
-
-➡ See **[[GUI Reference]]**
 
 ---
