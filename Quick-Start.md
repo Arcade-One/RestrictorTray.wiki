@@ -127,6 +127,8 @@ The restrictor should return to:
 
 ---
 
+---
+
 # Optional — Run RestrictorTray Automatically
 
 Once configuration is complete, you may want RestrictorTray to run quietly in the background and start automatically when Windows boots.
@@ -153,39 +155,27 @@ RestrictorTray will run silently in the background and automatically switch rest
 
 ---
 
-## Start RestrictorTray Automatically with Windows
+## Enable Automatic Startup
 
-To ensure RestrictorTray runs every time the computer starts, add it to the Windows Startup folder.
+RestrictorTray can automatically start when Windows boots.
 
-1. Press:
+In the **General** section:
 
-Win + R
+Enable:
 
-2. Type:
+Run at Windows startup
 
-shell:startup
+When enabled:
 
-3. Press:
-
-Enter
-
-The Windows Startup folder will open.
-
-4. Create a shortcut to:
-
-RestrictorTray.exe
-
-inside this folder.
-
-Now:
-
-RestrictorTray will automatically start each time Windows boots.
+RestrictorTray will automatically launch each time Windows starts.
 
 When combined with:
 
 Start minimized to tray
 
-the program will launch silently in the background.
+the program will start silently in the background.
+
+No manual Windows configuration is required.
 
 ---
 
