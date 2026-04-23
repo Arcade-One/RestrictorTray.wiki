@@ -46,9 +46,7 @@ This location is recommended.
 
 # Step 3 — First Launch Setup
 
-When RestrictorTray runs for the first time:
-
-You will see:
+When RestrictorTray runs for the first time you will see:
 
 First launch detected.  
 Please select the folder where you installed the TOS428 command line utility.
@@ -57,16 +55,9 @@ Click:
 
 **OK**
 
-Then select:
+Then select your default TOS428 installation path which by default is:
 
 C:\Program Files (x86)\tos428cl\
-
-RestrictorTray will automatically configure:
-
-- tos428cl.exe  
-- tos428cs.exe  
-
-No manual editing required.
 
 ---
 
