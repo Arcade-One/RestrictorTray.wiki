@@ -127,8 +127,6 @@ The restrictor should return to:
 
 ---
 
----
-
 # Optional — Run RestrictorTray Automatically
 
 Once configuration is complete, you may want RestrictorTray to run quietly in the background and start automatically when Windows boots.
