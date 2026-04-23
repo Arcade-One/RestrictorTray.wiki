@@ -43,14 +43,7 @@ To build the database:
 
 Click:
 
-Rebuild XML
-
-RestrictorTray will:
-
-1. Run MAME with the `-listxml` command  
-2. Scan all supported games  
-3. Identify games that use 4-way joysticks  
-4. Save the results internally  
+Rebuild XML 
 
 During this process:
 
@@ -58,45 +51,11 @@ A **Please Wait** message will appear.
 
 Typical rebuild time:
 
-30–90 seconds
-
-This depends on:
-
-- CPU speed  
-- MAME version  
-- Number of supported games  
+30–90 seconds  
 
 If rebuilding fails:
 
 ➡ See **[[Troubleshooting]]**
-
----
-
-# What the XML Database Contains
-
-The database stores:
-
-- All known 4-way MAME games  
-- Game names (ROM names)  
-- Required restrictor mode  
-
-Most MAME games use:
-
-**8-way mode**
-
-Only specific games use:
-
-**4-way mode**
-
-Examples of common 4-way games:
-
-- Pac-Man  
-- Ms. Pac-Man  
-- Donkey Kong  
-- Frogger  
-- Dig Dug  
-
-These games require strict directional movement and benefit from 4-way restrictors.
 
 ---
 
@@ -291,21 +250,5 @@ This setting is found in:
 See:
 
 ➡ **[[GUI Reference]]**
-
----
-
-# Performance Notes
-
-The MAME database is loaded once at startup.
-
-After loading:
-
-Game detection is extremely fast.
-
-RestrictorTray performance impact is minimal.
-
-For performance tuning:
-
-➡ See **[[GUI Reference]]**
 
 ---
