@@ -348,19 +348,3 @@ If problems continue:
 ➡ See **[[Troubleshooting]]**
 
 ---
-
-# Performance Notes
-
-Overrides are lightweight.
-
-Even with:
-
-Hundreds of overrides
-
-Performance remains fast.
-
-For performance tuning:
-
-➡ See **[[GUI Reference]]**
-
----
