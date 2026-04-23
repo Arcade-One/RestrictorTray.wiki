@@ -176,6 +176,20 @@ If it does not:
 
 ---
 
+Tip:
+
+After completing setup, you can configure RestrictorTray to start automatically using:
+
+Run at Windows startup
+
+in the General section.
+
+See:
+
+➡ [[Quick Start]]
+
+---
+
 # Administrator Permissions
 
 Some frontends run as administrator.
