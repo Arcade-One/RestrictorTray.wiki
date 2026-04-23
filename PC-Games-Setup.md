@@ -19,43 +19,6 @@ PC games use the default mode unless a manual override is created.
 
 ---
 
-# How PC Game Detection Works
-
-When a PC game launches:
-
-RestrictorTray reads:
-
-The executable name.
-
-Example:
-
-PAC-MAN256.exe
-
-RestrictorTray extracts:
-
-PAC-MAN256.exe
-
-Then:
-
-1. The name is normalized  
-2. Overrides are checked  
-3. If a match exists → override mode is applied  
-4. If no match exists → system default mode is used  
-
-Most PC games use:
-
-**8-way mode**
-
-Only specific games benefit from:
-
-**4-way mode**
-
-For override setup:
-
-➡ See **[[Overrides Guide]]**
-
----
-
 # Adding a PC Game Override
 
 To configure a PC game:
@@ -94,28 +57,6 @@ No manual save is required.
 For full override instructions:
 
 ➡ See **[[Overrides Guide]]**
-
----
-
-# Recommended PC Game Workflow
-
-Most PC games should run in:
-
-**8-way mode**
-
-Only add RestrictorTray overrides for games that benefit from:
-
-**4-way movement**
-
-Typical examples:
-
-- PAC-MAN 256  
-- Pac-Man Museum+  
-- Pac-Man Championship Edition  
-
-Most users only need:
-
-A small number of overrides.
 
 ---
 
@@ -326,21 +267,5 @@ Fix:
 Create a PC Games override.
 
 ➡ See **[[Overrides Guide]]**
-
----
-
-# Performance Notes
-
-PC game detection is lightweight.
-
-Executable matching is fast.
-
-Even with many overrides:
-
-Performance remains stable.
-
-For performance-related settings:
-
-➡ See **[[GUI Reference]]**
 
 ---
