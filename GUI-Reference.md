@@ -12,35 +12,39 @@ The **General** section contains global behavior settings that control how Restr
 
 ---
 
-## App Startup Mode
+## Start minimized to tray
 
-Defines the restrictor position when RestrictorTray starts.
+When enabled:
 
-Typical setting:
+RestrictorTray starts hidden in the system tray instead of opening the main window.
 
-8-way
+Recommended usage:
 
-Recommended value:
+Enable this after setup so RestrictorTray runs silently during normal operation.
 
-8-way
+Often used together with:
 
-This ensures your joystick starts in a safe, unrestricted position.
+Run at Windows startup
 
 ---
 
-## Global Exit Mode
+## Run at Windows startup
 
-Defines the restrictor position after a game closes.
+When enabled:
 
-Typical setting:
+RestrictorTray will automatically launch when Windows starts.
 
-8-way
+This option creates a shortcut in the Windows Startup folder.
 
-Recommended value:
+Recommended usage:
 
-8-way
+Enable this option after completing configuration so RestrictorTray runs automatically in the background.
 
-This prevents the restrictor from remaining in 4-way mode after exiting a game.
+Works best when combined with:
+
+Start minimized to tray
+
+This allows RestrictorTray to start silently without opening the main window.
 
 ---
 
@@ -82,21 +86,35 @@ For more performance-related information:
 
 ---
 
-## Start Minimized to Tray
+## App Startup Mode
 
-If enabled:
+Defines the restrictor position when RestrictorTray starts.
 
-RestrictorTray launches directly into the system tray instead of opening the main window.
+Typical setting:
 
-Recommended for:
+8-way
 
-- Arcade cabinets  
-- Systems that auto-start RestrictorTray  
-- Frontend-driven setups  
+Recommended value:
 
-If disabled:
+8-way
 
-The main window appears when the program starts.
+This ensures your joystick starts in a safe, unrestricted position.
+
+---
+
+## Global Exit Mode
+
+Defines the restrictor position after a game closes.
+
+Typical setting:
+
+8-way
+
+Recommended value:
+
+8-way
+
+This prevents the restrictor from remaining in 4-way mode after exiting a game.
 
 ---
 
